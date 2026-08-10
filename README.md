@@ -1,6 +1,6 @@
-# FFmpeg mínimo para o Flips
+# FFmpeg mínim
 
-Build Docker de dois binários FFmpeg estáticos e reduzidos ao que o Flips usa —
+Build Docker de dois binários FFmpeg estáticos e reduzidos:
 `ffmpeg.exe` (**Windows x64**) e `ffmpeg` (**Linux x64**).
 
 ## Como usar
@@ -18,7 +18,7 @@ Pré-requisito: Docker Desktop instalado e rodando.
    Windows (export MP4, import MP4/HEVC/WebM, export WebM, export com efeitos).
 3. Se tudo passar: abra `out\test-assets\out.mp4` e `out.webm` num player para
    conferir vídeo e áudio, depois copie `out\ffmpeg.exe` (e/ou `out\ffmpeg` no
-   Linux) por cima do binário em `datafiles\ffmpeg\` do projeto Flips.
+   Linux) por cima do binário em `datafiles\ffmpeg\` do projeto.
 
 A primeira build demora ~20–40 min (compila as libs duas vezes — uma p/ Windows,
 outra p/ Linux — e o FFmpeg). As seguintes usam o cache do Docker e são rápidas.
