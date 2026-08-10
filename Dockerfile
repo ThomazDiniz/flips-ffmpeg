@@ -1,5 +1,5 @@
 # =============================================================================
-# FFmpeg minimo para o Flips — gera DOIS binarios estaticos:
+# FFmpeg minimo  — gera DOIS binarios estaticos:
 #   - ffmpeg.exe  (Windows x64, cross-compile via mingw-w64)
 #   - ffmpeg      (Linux x64, nativo)
 # Ambos com o MESMO conjunto de codecs/filtros (secao 4 de FFMPEG_BUILD_MINIMO.md).
