@@ -1,4 +1,4 @@
-# FFmpeg mínim
+# FFmpeg mínimo
 
 Build Docker de dois binários FFmpeg estáticos e reduzidos:
 `ffmpeg.exe` (**Windows x64**) e `ffmpeg` (**Linux x64**).
