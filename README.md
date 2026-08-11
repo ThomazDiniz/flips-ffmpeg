@@ -14,8 +14,7 @@ Pré-requisito: Docker Desktop instalado e rodando.
    - `out\dll-deps.txt` — DLLs que o exe usa (só de sistema)
    - `out\licenses\` — textos de licença p/ distribuição
    - `out\BUILD_INFO.txt` / `out\BUILD_INFO_LINUX.txt` — versões e tamanhos
-2. `test.bat` — roda os 6 testes que replicam os comandos reais do jogo, no
-   Windows (export MP4, import MP4/HEVC/WebM, export WebM, export com efeitos).
+2. `test.bat` — roda os 6 testes que replicam os comandos.
 3. Se tudo passar: abra `out\test-assets\out.mp4` e `out.webm` num player para
    conferir vídeo e áudio, depois copie `out\ffmpeg.exe` (e/ou `out\ffmpeg` no
    Linux) por cima do binário em `datafiles\ffmpeg\` do projeto.
